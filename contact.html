@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact | Nara Botanicals</title><link rel="stylesheet" href="styles.css"></head>
+<body class="contact-page">
+<header class="site-header scrolled" id="siteHeader">
+  <nav class="header-nav" id="mainNav" aria-label="Main navigation">
+    <div class="menu-head"><b>Nara</b><button class="menu-close" type="button" aria-label="Close menu">×</button></div>
+    <a href="index.html#products">Products</a>
+    <a href="index.html#shelf">About</a>
+    <a href="contact.html" aria-current="page">Contact</a>
+    <a href="index.html#journal">Journal</a>
+  </nav>
+  <a class="header-brand" href="index.html">Nara</a>
+  <div class="header-actions">
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+    <button class="icon-button" aria-label="Search">⌕</button>
+    <button class="icon-button" aria-label="Saved products">♡</button>
+    <button class="cart-toggle" type="button">Shop products <span class="cart-count">0</span></button>
+  </div>
+</header>
+<main class="contact">
+  <section class="contact-intro"><p class="eyebrow">Contact</p><h1>Let's talk <em>slowly</em>, and about skin.</h1><p>Questions about a ritual, an order or a refill? Write to us and a real person from our apothecary will reply within two working days.</p>
+  <dl><dt>Email</dt><dd>hello@nara-botanicals.example</dd><dt>Studio</dt><dd>12 Garden Lane, Alexandria</dd><dt>Hours</dt><dd>Sun to Thu, 10:00 to 18:00</dd></dl></section>
+  <form class="contact-form" id="contactForm" novalidate>
+    <label>Name<input name="name" required></label>
+    <label>Email<input name="email" type="email" required></label>
+    <label>Topic<select name="topic"><option>Product advice</option><option>Order help</option><option>Refills</option><option>Wholesale</option></select></label>
+    <label>Message<textarea name="message" rows="5" required></textarea></label>
+    <button type="submit">Send message</button>
+    <p class="form-note" role="status"></p>
+  </form>
+</main>
+<footer class="site-footer" id="footer">
+  <div class="sf-top">
+    <div class="sf-brand"><b>Nara</b><p>Botanical skincare for slower rituals. Small-batch, plant-first and refillable.</p>
+      <form class="sf-news" id="newsForm" novalidate><label for="newsEmail">Join the slow letter</label><div><input id="newsEmail" type="email" placeholder="Your email" autocomplete="email"><button type="submit">Subscribe</button></div><p class="sf-note" role="status"></p></form></div>
+    <nav aria-label="Shop"><h4>Shop</h4><a href="index.html#products">Products</a><a href="index.html#journal">Best sellers</a><a href="index.html#arrival">New arrival</a><a href="index.html#rituals">Rituals</a></nav>
+    <nav aria-label="About"><h4>About</h4><a href="index.html#shelf">Our story</a><a href="index.html#shelf">Ingredients</a><a href="index.html#journal">Journal</a><a href="index.html#testimonials">Reviews</a></nav>
+    <nav aria-label="Help"><h4>Help</h4><a href="contact.html">Contact</a><a href="contact.html">Shipping</a><a href="contact.html">Returns</a><a href="contact.html">FAQ</a></nav>
+  </div>
+  <div class="sf-bottom"><span>&copy; 2026 Nara Botanicals. All rights reserved.</span><span>Photography via Unsplash.</span></div>
+</footer>
+<div class="drawer-overlay" aria-hidden="true"></div>
+<aside class="drawer" aria-label="Shopping bag">
+  <div class="drawer-top"><h2>Your bag</h2><button class="drawer-close" type="button" aria-label="Close cart">×</button></div>
+  <div class="cart-empty"><p>Your bag is empty</p><span>Add a product to start your ritual.</span></div>
+  <div class="cart-items"></div>
+  <div class="cart-foot"><div class="sub"><span>Subtotal</span><b class="cart-subtotal">$0.00</b></div><button class="checkout" type="button" disabled>Checkout</button></div>
+</aside>
+<script src="site.js"></script>
+<script>
+document.getElementById('contactForm').addEventListener('submit',function(e){e.preventDefault();var f=e.target,n=f.querySelector('.form-note');
+if(!f.name.value.trim()||!/^\S+@\S+\.\S+$/.test(f.email.value)||!f.message.value.trim()){n.textContent='Please add your name, a valid email and a message.';n.className='form-note err';return}
+n.textContent='Thank you, '+f.name.value.trim()+'. Your message was received (demo, nothing is sent).';n.className='form-note ok';f.reset()});
+</script>
+</body></html>
